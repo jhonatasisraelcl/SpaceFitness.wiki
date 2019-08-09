@@ -11,5 +11,15 @@ Mas agora é possível imaginar essa mesma academia daqui a 5 anos,  levando na 
 Diante destes pontos, é possível realizar a otimização do Processo de Prescrição de Grades de Exercícios (PPGE) utilizando técnicas baseadas em Inteligência Artificial(IA). Segundo SILVA (2017, apud, LUGER, 2008) A IA é uma subárea da Ciência da Computação que se outorga às atividades que são complexas e árduas para os humanos, essas atividades podem envolver otimização combinatória, que se aplicam às mais diversas áreas do conhecimento humano. Essas abordagens dispõem de algoritmos heurísticos como forma de fazer a minimização da enorme quantidade de combinações em meio aos estados possíveis no espaço de busca, podendo se obter uma solução aceitável ao problema. 
 Portanto, o software que será desenvolvido é uma ferramenta de gestão que reúne todas as informações em um só lugar, e democratiza o acesso a elas, ele possuirá duas versões, uma web que será onde os administradores da academia terão acesso a todos tipos de informações, como por exemplo o Controle de Vendas, Controle de Acesso por Biometria, Controle Financeiro, já a outra será um app mobile onde o usuário terá disponível as Notícias da Academia, Avaliação Física e de Treino, Acesso a Ficha de Treino, Envio de Mensagens, Liberação da Catraca, Consulta e Reserva de Aulas. 
 
+# Funcionalidades dos Atores
+
+***
+
+## Administrador
+Responsável pelo Cadastro,  Inativação e Atualização dos dados de Administradores, de Moderadores e Usuários. Responsável também pela parte Administrativa e Financeira da academia, gerenciando toda a parte Operacional e Funcional da empresa.
+## Moderador
+Responsável pelo Cadastro, Inativação e Atualização dos Usuários. São responsáveis pela geração de conteúdos para a parte mobile do software, ajudando e validando na Geração dos Exercícios, das Dietas, das Notícias e Chat. 
+## Usuário
+Responsável somente pela utilização do software mobile, ele terá acesso aos seus Dados Pessoais, Notícias, Ficha de Treinamento, Ficha de Dieta, poderá retornar Feedback e realizar a própria inativação.  
 
 
