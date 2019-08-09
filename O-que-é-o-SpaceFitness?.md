@@ -1,4 +1,4 @@
-# **Requisitos do Sistema Space Fitness**
+# **Abrangência e sistemas relacionados**
 
 ***
 Este estudo visa a criação de um software para academias que poderá ser utilizado como ferramenta tecnológica para automatizar processos. Melhor dizendo, eles são programas que realizam tarefas repetitivas e tornam o seu trabalho menos burocrático.
